@@ -1,0 +1,17 @@
+[Core]
+versions = ["lts", "1", "pre"]
+
+["Core 32-bit"]
+group = "Core"
+versions = ["1"]
+os = ["ubuntu-latest"]
+arch = "x86"
+
+[AD]
+versions = ["lts", "1"]
+
+[Enzyme]
+versions = ["lts", "1"]
+
+[QA]
+versions = ["lts", "1"]
